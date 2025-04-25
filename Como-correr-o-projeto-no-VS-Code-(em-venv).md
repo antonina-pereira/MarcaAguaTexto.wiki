@@ -25,7 +25,7 @@ cd MarcaAguaTexto
 
 ---
 
-## ✅ 3. Criar e ativar um ambiente virtual (venv)
+## 3. Criar e ativar um ambiente virtual (venv)
 
 ### Windows PowerShell:
 
