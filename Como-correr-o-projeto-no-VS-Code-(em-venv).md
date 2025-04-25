@@ -1,5 +1,3 @@
-# Como correr o projeto no VS Code (em venv)
-
 > Estas instruções permitem correr o projeto com total isolamento, sem alterar o sistema e de forma compatível com a estrutura da equipa.
 
 ---
