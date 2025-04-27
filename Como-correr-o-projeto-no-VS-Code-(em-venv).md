@@ -35,6 +35,7 @@ python -m venv venv
 pip install -r MarcaAguaTexto/requirements.txt
 pip install pytest
 $env:PYTHONPATH = "$PWD\MarcaAguaTexto"
+```
 ---
 
 ## 4. Correr o programa principal
